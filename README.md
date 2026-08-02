@@ -9,26 +9,23 @@ Keep your desktop icons exactly where you left them after every reboot. Say good
 
 - **Automatic Icon Restoration**: Automatically restores your icons to their saved positions every time you sign in to Windows.
 - **Zero Background Resource Usage**: The app only runs at startup to restore the layout and then completely exits. **No RAM or CPU consumed** in the background.
+- **Instant Restore (No Explorer Restart)**: Uses the native Windows COM API (`IFolderView`) to move icons instantly without flashing the screen or restarting `explorer.exe`.
+- **Locked Icons Support**: Properly handles active/running app shortcuts and Public Desktop icons that usually reset to the far left when Explorer is restarted.
 - **Modern & Lightweight UI**: Built with `eframe` / `egui`, the interface is clean, ultra-lightweight, and easy to use.
 - **Multi-language Support**: Supports English and Vietnamese.
 - **Highly Optimized**: The executable is optimized for minimal size and smooth performance.
 
 ## 🚀 How to Use
 
-For the app to work correctly, please follow these steps:
-
-1. **Turn off 'Auto arrange icons'**
-   - Right-click on an empty space on your Desktop.
-   - Select **View** -> Uncheck **Auto arrange icons**.
-2. **Arrange icons as you like**
+1. **Arrange icons as you like**
    - Drag and drop your icons to arrange them exactly how you want.
-3. **Save Profile**
+2. **Save Profile**
    - Open the **No More Desktop Rearrange** app.
-   - Click the **Save Profile** button to memorize the current layout.
-4. **Enable Start with Windows**
+   - Click the **Save Profile** button to memorize the current layout (coordinates are saved in `profile.json`).
+3. **Enable Start with Windows**
    - Toggle the switch for **Start with Windows** so the app can automatically restore your layout on startup.
 
-> **Note**: Whenever you move icons or add new ones and want to keep that layout, just open the app and click **Save Profile** again.
+> **Note**: For the best experience, it is recommended to right-click on your desktop -> **View** -> uncheck **Auto arrange icons** so Windows doesn't immediately override your custom layout.
 
 ## 📥 Installation
 
