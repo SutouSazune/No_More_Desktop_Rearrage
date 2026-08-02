@@ -3,54 +3,54 @@
 ![Rust](https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
-Giữ icon desktop của bạn luôn đúng vị trí sau mỗi lần khởi động máy tính. Không còn nỗi lo Windows tự động xáo trộn các icon trên màn hình của bạn!
+Keep your desktop icons exactly where you left them after every reboot. Say goodbye to Windows automatically scrambling your carefully arranged desktop icons!
 
-## ✨ Tính năng nổi bật
+## ✨ Features
 
-- **Khôi phục vị trí icon tự động**: Tự động đưa các icon về đúng vị trí đã lưu mỗi khi bạn đăng nhập vào Windows.
-- **Không chạy ngầm**: Ứng dụng chỉ chạy lên lúc khởi động để khôi phục icon rồi tự động thoát hoàn toàn, **không tiêu tốn RAM hay CPU** của hệ thống.
-- **Giao diện hiện đại & Đơn giản**: Được xây dựng bằng thư viện đồ hoạ tối ưu (`eframe` / `egui`), giao diện gọn gàng, siêu nhẹ và dễ sử dụng.
-- **Hỗ trợ đa ngôn ngữ**: Hỗ trợ Tiếng Việt và Tiếng Anh.
-- **Tối ưu cực nhẹ**: File thực thi (`.exe`) được tối ưu hoá kích thước nhỏ nhất, hoạt động trơn tru.
+- **Automatic Icon Restoration**: Automatically restores your icons to their saved positions every time you sign in to Windows.
+- **Zero Background Resource Usage**: The app only runs at startup to restore the layout and then completely exits. **No RAM or CPU consumed** in the background.
+- **Modern & Lightweight UI**: Built with `eframe` / `egui`, the interface is clean, ultra-lightweight, and easy to use.
+- **Multi-language Support**: Supports English and Vietnamese.
+- **Highly Optimized**: The executable is optimized for minimal size and smooth performance.
 
-## 🚀 Hướng dẫn sử dụng
+## 🚀 How to Use
 
-Để ứng dụng hoạt động chính xác, vui lòng làm theo các bước sau:
+For the app to work correctly, please follow these steps:
 
-1. **Tắt 'Tự sắp xếp icon' (Auto arrange icons)**
-   - Click chuột phải vào khoảng trống trên Desktop
-   - Chọn **View** -> Bỏ tick ở mục **Auto arrange icons**
-2. **Sắp xếp icon theo ý thích**
-   - Kéo thả và sắp xếp các icon trên desktop theo ý muốn của bạn.
-3. **Lưu Profile**
-   - Mở ứng dụng **No More Desktop Rearrange**.
-   - Bấm vào nút **Lưu Profile** (Save Profile) để ghi nhớ vị trí hiện tại.
-4. **Bật Khởi động cùng Windows**
-   - Gạt công tắc ở mục **Khởi động cùng Windows** (Start with Windows) để ứng dụng tự động khôi phục vị trí icon mỗi lần khởi động máy.
+1. **Turn off 'Auto arrange icons'**
+   - Right-click on an empty space on your Desktop.
+   - Select **View** -> Uncheck **Auto arrange icons**.
+2. **Arrange icons as you like**
+   - Drag and drop your icons to arrange them exactly how you want.
+3. **Save Profile**
+   - Open the **No More Desktop Rearrange** app.
+   - Click the **Save Profile** button to memorize the current layout.
+4. **Enable Start with Windows**
+   - Toggle the switch for **Start with Windows** so the app can automatically restore your layout on startup.
 
-> **Lưu ý**: Bất cứ khi nào bạn thay đổi vị trí icon hoặc thêm icon mới và muốn giữ lại vị trí đó, hãy mở ứng dụng và bấm **Lưu Profile** lần nữa.
+> **Note**: Whenever you move icons or add new ones and want to keep that layout, just open the app and click **Save Profile** again.
 
-## 📥 Cài đặt
+## 📥 Installation
 
-1. Truy cập trang [Releases](../../releases/latest).
-2. Tải xuống file `no-more-desktop-rearrange.exe`.
-3. Đặt file vào một thư mục cố định (ví dụ: `C:\Tools\`).
-4. Chạy file exe để thiết lập.
+1. Go to the [Releases](../../releases/latest) page.
+2. Download the `no-more-desktop-rearrange.exe` file.
+3. Place the file in a permanent folder (e.g., `C:\Tools\`).
+4. Run the executable to set it up.
 
-## 🛠 Dành cho Lập trình viên (Build từ mã nguồn)
+## 🛠 For Developers (Build from source)
 
-Dự án được viết hoàn toàn bằng **Rust**. Để tự build dự án, bạn cần cài đặt [Rust và Cargo](https://rustup.rs/).
+This project is written entirely in **Rust**. To build it yourself, you need to install [Rust and Cargo](https://rustup.rs/).
 
 ```bash
-# Clone kho lưu trữ
+# Clone the repository
 git clone https://github.com/YOUR_USERNAME/No_More_Desktop_Rearrage.git
 cd No_More_Desktop_Rearrage
 
-# Build tối ưu (Release)
+# Build optimized release
 cargo build --release
 ```
 
-File thực thi sẽ nằm tại: `target/release/no-more-desktop-rearrange.exe`.
+The executable will be located at: `target/release/no-more-desktop-rearrange.exe`.
 
-## 📜 Giấy phép
-Dự án được phát hành dưới giấy phép MIT (MIT License). Bạn có thể tự do sửa đổi và phân phối.
+## 📜 License
+This project is licensed under the MIT License. You are free to modify and distribute it.
