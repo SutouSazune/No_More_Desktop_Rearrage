@@ -3,7 +3,7 @@
 ![Rust](https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
-Keep your desktop icons exactly where you left them after every reboot. Too lazy to settings?, tired of the affect of all the stopid apps that change icon on desktop position? This is for you.
+Keep your desktop icons exactly where you left them after every reboot. Too lazy to setting?, tired of the affect of all the stopid apps that change icon on desktop position? This is for you.
 
 ## ✨ Features
 
